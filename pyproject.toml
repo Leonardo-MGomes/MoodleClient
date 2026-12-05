@@ -3,7 +3,7 @@ name = "moodleclient"
 version = "0.2.0"
 requires-python = ">=3.12"
 dependencies = [
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "pydantic[email]>=2.13.5",
 ]
 
